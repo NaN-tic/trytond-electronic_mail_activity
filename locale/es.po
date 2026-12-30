@@ -128,3 +128,7 @@ msgstr "Envio correo"
 msgctxt "view:res.user:"
 msgid "Activity SMTP info"
 msgstr "Información actividad SMTP"
+
+msgctxt "field:activity.type,send_mail_automatically:"
+msgid "Send Mail Automatically"
+msgstr "Enviar correo automáticamente"
