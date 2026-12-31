@@ -10,6 +10,7 @@ from configparser import ConfigParser
 MODULE = 'electronic_mail_activity'
 PREFIX = 'nantic'
 MODULE2PREFIX = {
+    'widgets': 'nantic',
     'electronic_mail_wizard': 'nantic',
     'activity_contact': 'nantic',
 }

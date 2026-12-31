@@ -7,7 +7,7 @@
     </xpath>
     <xpath expr="/form/notebook/page[@name='description']" position="before">
         <page name="mail_content">
-            <field name="mail_content" widget="document" colspan="4"  height="400"/>
+            <field name="mail_content" widget="document" inherit_theme="1" colspan="4"  height="400"/>
         </page>
     </xpath>
     <xpath expr="/form/label[@name='state']" position="replace" />
